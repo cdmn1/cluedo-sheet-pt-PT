@@ -1,44 +1,23 @@
+- name: Green
+  base_character: true
+  emoji: 🟩
+
 - name: Mustard
   base_character: true
   emoji: 🟨
 
-- name: White
+- name: Peacock
   base_character: true
-  emoji: 🎴
+  emoji: 🦚
 
 - name: Plum
   base_character: true
   emoji: 🟪
 
-- name: Green
-  base_character: true
-  emoji: 🟩
-
-- name: Peacock (Azul)
-  base_character: true
-  emoji: 🦚
-
-- name: Scarlet
+- name: Scarlett
   base_character: true
   emoji: 🟥
 
-- name: Rose
-  base_character: false
-  edition: master
-  emoji: 🌹
-
-- name: Sgt. Gray
-  base_character: false
-  edition: master
-  emoji: 👨‍🦳
-
-- name: M. Brunette
-  base_character: false
-  edition: master
-  emoji: 🟫
-
-- name: Ms. Peach
-  base_character: false
-  edition: master
-  emoji: 🍑
-
+- name: White
+  base_character: true
+  emoji: ⬜
