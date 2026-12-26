@@ -1,5 +1,6 @@
 ---
 title: Cluedo
+layout: default
 lang: pt-PT
 ---
 
