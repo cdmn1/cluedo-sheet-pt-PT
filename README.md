@@ -1,13 +1,13 @@
-# About
+# Folha de Dedução de Cluedo
 
-Simple, interactive detective sheets to use for the board game Clue / Cluedo that are mobile friendly.
-Not intended to offer an advantage over those using the traditional paper sheets.
+Folha de dedução interativa para Cluedo, adaptada a dispositivos móveis e traduzida para português europeu (pt-PT).
 
-Short link: [bit.ly/clue-sheet](https://bit.ly/clue-sheet)
+A lista de personagens, armas e divisões corresponde à edição Pocket Cluedo de 2023.
 
-## Editions
+## Edições
 
-| Edition |
-| ------- |
-| [Clue](https://github.com/cdmn1/cluedo-sheet-pt-PT/blob/main/clue) |
-| [Clue Master](https://lowlydba.github.io/clue-sheet/clue-master) |
+| Edição |
+| --- |
+| [Cluedo](https://cdmn1.github.io/cluedo-sheet-pt-PT/clue) |
+
+Esta é uma ferramenta independente, criada por fãs, e não é afiliada, patrocinada ou aprovada pela Hasbro. Cluedo é uma marca registada da Hasbro, Inc.
