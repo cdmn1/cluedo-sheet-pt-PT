@@ -1,10 +1,14 @@
-- name: Faca
-  base: true
-  emoji: 🔪
-  
 - name: Castiçal
   base: true
   emoji: 🕎
+
+- name: Faca
+  base: true
+  emoji: 🔪
+
+- name: Cano
+  base: true
+  emoji: 🦿
 
 - name: Pistola
   base: true
@@ -14,20 +18,6 @@
   base: true
   emoji: ⛓️
 
-- name: Cano
-  base: true
-  emoji: 🦿
-
-- name: Ferramenta
+- name: Chave Inglesa
   base: true
   emoji: 🔧
-
-- name: Poison
-  base: false
-  edition: master
-  emoji: 🏺
-
-- name: Horseshoe
-  base: false
-  edition: master
-  emoji: 🐴
