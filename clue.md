@@ -1,4 +1,9 @@
-# Clue Standard Edition
+---
+title: Cluedo
+lang: pt-PT
+---
+
+# Cluedo — Folha de Dedução
 
 {% assign edition = "standard" %}
 
