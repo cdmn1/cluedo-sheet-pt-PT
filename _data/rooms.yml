@@ -1,77 +1,35 @@
-# Base Rooms
-- name: Sala de Jantar
+- name: Salão de Festas
   base: true
-  emoji: 🍽️
-
-- name: Cozinha
-  base: true
-  emoji: 🍳
-
-- name: Sala da Música 
-  base: true
-  emoji: 🔭
+  emoji: 🕺
 
 - name: Salão de Jogos
   base: true
   emoji: 🎱
 
-- name: Biblioteca 
+- name: Sala de Música
+  base: true
+  emoji: 🎵
+
+- name: Sala de Jantar
+  base: true
+  emoji: 🍽️
+
+- name: Hall
+  base: true
+  emoji: 🏛️
+
+- name: Cozinha
+  base: true
+  emoji: 🍳
+
+- name: Biblioteca
   base: true
   emoji: 📚
 
-# Standard Edition only
 - name: Sala
-  base: false
-  edition: standard
+  base: true
   emoji: 🛋️
 
-- name: Hall
-  base: false
-  edition: standard
-  emoji: 🏛️
-
-- name: Salão de Festas
-  base: false
-  edition: standard
-  emoji: 🕺
-
 - name: Escritório
-  base: false
-  edition: standard
+  base: true
   emoji: 📜
-
-# Master Edition only
-- name: Courtyard
-  base: false
-  edition: master
-  emoji: 🗿
-
-- name: Gazebo
-  base: false
-  edition: master
-  emoji: 🏯
-
-- name: Drawing Room
-  base: false
-  edition: master
-  emoji: ✏️
-
-- name: Carriage House
-  base: false
-  edition: master
-  emoji: 🐎
-
-- name: Trophy Room
-  base: false
-  edition: master
-  emoji: 🏆
-
-- name: Studio
-  base: false
-  edition: master
-  emoji: 🎨
-
-- name: Fountain
-  base: false
-  edition: master
-  emoji: ⛲
