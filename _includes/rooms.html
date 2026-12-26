@@ -1,14 +1,14 @@
-<h2>Rooms</h2>
+<h2>Onde?</h2>
 <table>
     <tr>
-      <th>Name</th>
-      <th>Status</th>
+      <th>Nome</th>
+      <th>Estado</th>
     </tr>
   {% for room in site.data.rooms %}
     {% if room.base or room.edition == edition %}
         <tr>
             <td class="guess-component">{{ room.name }}</td>
-            <td><input type="button" class="multi-checkbox" value="&#x2B1C;" /></td>
+            <td><input type="button" class="multi-checkbox" value="&#x2B1C;" aria-label="Marcar estado" /></td>
         </tr>
     {% endif %}
   {% endfor %}
